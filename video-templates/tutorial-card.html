@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>AI Resource Pro tutorial card</title>
+<link rel="stylesheet" href="film-style.css">
+<link rel="stylesheet" href="tutorial-notes.css">
+<body>
+<main id="tutorial" data-composition-id="tutorial" data-duration="7" data-width="1920" data-height="1080">
+  <section class="prompt-card">
+    <header class="prompt-head"><b>01</b><span>A tutorial step</span></header>
+    <p class="prompt-body">Replace this line with your own recording or demonstration notes.</p>
+    <footer class="prompt-foot"><span>ILLUSTRATIVE EXAMPLE</span><span class="side">AI Resource Pro</span></footer>
+  </section>
+</main>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="film-moves.js"></script>
+<script>
+const timeline=gsap.timeline({paused:true});
+const motion=window.Film(timeline);
+motion.card('.prompt-card','.prompt-body',0.15);
+motion.cardOut('.prompt-card',6.7);
+window.__timelines={tutorial:timeline};
+timeline.play();
+</script>
+</body>
+</html>

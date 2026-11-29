@@ -1,0 +1,49 @@
+/* Brand tokens from the site's globals.css. Blues and whites only. */
+
+:root {
+  --ground: #0d1117;
+  --card: #121922;
+  --line: #2b3644;
+  --ink: #f8fafc;
+  --quiet: #a3adbb;
+  --brand: #46aae9;
+  --ice: #bfe3fa;
+  --sky: #7cc4f2;
+  --cobalt: #3a86e8;
+  --display: "Funnel Display", sans-serif;
+  --body: "Geist", sans-serif;
+  --mono: "Geist Mono", monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); color: var(--ink); font-family: var(--body); }
+
+.big { font-family: var(--display); font-weight: 600; font-size: 104px; line-height: 1.04; letter-spacing: -0.02em; color: var(--ink); }
+.mid { font-family: var(--display); font-weight: 600; font-size: 60px; line-height: 1.1; letter-spacing: -0.01em; color: var(--ink); }
+.say { font-family: var(--body); font-weight: 500; font-size: 40px; line-height: 1.25; color: var(--quiet); }
+.tag { font-family: var(--mono); font-weight: 500; font-size: 30px; color: var(--sky); }
+.hit { color: var(--sky); }
+.w { display: inline-block; }
+
+.prompt-card { position: absolute; left: 150px; right: 150px; top: 150px; bottom: 130px; background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 52px 64px; display: flex; flex-direction: column; }
+.prompt-head { display: flex; align-items: baseline; gap: 26px; margin-bottom: 36px; }
+.prompt-head b { font-family: var(--display); font-weight: 600; font-size: 56px; color: var(--brand); }
+.prompt-head span { font-family: var(--display); font-weight: 500; font-size: 56px; color: var(--ink); }
+.prompt-body { flex: 1; font-family: var(--mono); font-weight: 400; font-size: 44px; line-height: 1.42; color: var(--ink); }
+.prompt-foot { font-family: var(--mono); font-weight: 500; font-size: 30px; color: var(--quiet); }
+.swap { color: var(--sky); font-weight: 600; }
+
+.hook-line { position: absolute; left: 210px; right: 210px; top: 756px; text-align: center; font-family: var(--mono); font-weight: 500; font-size: 46px; line-height: 1.3; color: var(--ink); }
+.full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
+.layer { position: absolute; inset: 0; overflow: hidden; }
+.note { position: absolute; background: var(--ground); border: 2px solid var(--line); border-radius: 16px; padding: 22px 30px 26px; }
+.note .mid { font-size: 50px; margin-bottom: 6px; }
+.note .say { font-size: 36px; }
+.ring { position: absolute; border: 3px solid var(--sky); border-radius: 10px; }
+.row-name { position: absolute; font-family: var(--display); font-weight: 600; font-size: 54px; color: var(--ink); }
+.row-note { position: absolute; font-family: var(--body); font-weight: 500; font-size: 36px; color: var(--ice); }
+.num { position: absolute; font-family: var(--display); font-weight: 600; font-size: 44px; color: var(--ink); }
+.cost { position: absolute; font-family: var(--mono); font-weight: 500; font-size: 42px; color: var(--ice); }
+.mk { color: var(--ink); }
+.prompt-foot { display: flex; justify-content: space-between; align-items: baseline; }
+.prompt-foot .side { font-family: var(--body); font-weight: 500; font-size: 34px; color: var(--ice); }

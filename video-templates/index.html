@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Resource Pro film outro</title>
+<style>
+body{margin:0;background:#090e15;color:#edf7ff;font:600 28px system-ui;text-align:center} main{position:relative;max-width:1280px;aspect-ratio:16/9;margin:auto;overflow:hidden;background:radial-gradient(ellipse,#132337,#090e15 65%)} canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0} img{position:absolute;left:33.33%;top:56.5%;width:33.33%;opacity:0} #url{position:absolute;top:67.6%;width:100%;opacity:0;font-size:clamp(13px,3vw,32px)} button{padding:10px 22px;font:inherit;border-radius:9px;font-size:16px}
+</style>
+<main aria-label="AI Resource Pro film outro">
+<canvas id="logo3d" width="1920" height="1080" aria-hidden="true"></canvas>
+<img id="wordmark" src="wordmark-dark.svg" alt="AI Resource Pro">
+<div id="url">airesourcepro.com</div>
+</main>
+<button id="replay" type="button">Replay outro</button>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script type="module">
+import * as THREE from './node_modules/three/build/three.module.js';
+const DURATION=11.4;
+const tl=window.gsap.timeline({paused:true});
+const source=(await import('./outro-adapter.js')).installOutro;
+source(THREE,tl,DURATION);
+tl.to('#wordmark',{opacity:1,duration:.7,ease:'power2.out'},7.55);
+tl.to('#url',{opacity:1,duration:.35},8);
+tl.to('#logo3d, #wordmark, #url',{opacity:0,duration:.6},DURATION-.6);
+document.getElementById('replay').addEventListener('click',()=>tl.restart());
+tl.play();
+</script>
+</html>

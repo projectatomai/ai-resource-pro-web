@@ -1,0 +1,120 @@
+{
+  "tracks": [
+    {
+      "slug": "claude",
+      "name": "Claude",
+      "headline": "Give Claude the keys to your codebase.",
+      "description": "Set up Claude Code so it plans before it edits, follows your project’s rules, and checks its own work."
+    },
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT & Codex",
+      "headline": "Get real work out of Codex.",
+      "description": "Use the Codex CLI for hands-on work, and learn when ChatGPT is the better tool for the job."
+    },
+    {
+      "slug": "computer-use",
+      "name": "Computer use",
+      "headline": "Let an agent drive the mouse.",
+      "description": "Learn how to test your own apps and set guardrails before an agent touches anything that matters."
+    },
+    {
+      "slug": "ai-video",
+      "name": "AI video",
+      "headline": "Make AI video on your own GPU.",
+      "description": "Learn how to choose an open-weight model, set up a workflow, and keep generation costs down."
+    }
+  ],
+  "tutorials": [
+    {
+      "track": "ai-video",
+      "slug": "comfyui-runpod-agent",
+      "title": "Set up ComfyUI on Runpod with your agent",
+      "description": "Six prompts that take Claude Code or Codex from an empty Runpod account to a finished LTX-2.5 clip, with a guide to choosing a quantization and a GPU.",
+      "level": "Advanced",
+      "minutes": 11,
+      "format": "Video + article"
+    },
+    {
+      "track": "ai-video",
+      "slug": "runpod-cost-tips",
+      "title": "Keep your Runpod bill down when making AI video",
+      "description": "Where Runpod charges come from when you generate video with ComfyUI, and seven habits that cut them: storage, stopping vs terminating, test renders and billing alerts.",
+      "level": "Beginner",
+      "minutes": 7,
+      "format": "Article"
+    },
+    {
+      "track": "ai-video",
+      "slug": "runpod-open-weight-video",
+      "title": "Run open-weight AI video models on Runpod",
+      "description": "Rent a GPU on Runpod, set up ComfyUI, and generate video with open-weight models you run yourself.",
+      "level": "Intermediate",
+      "minutes": 20,
+      "format": "Article"
+    },
+    {
+      "track": "chatgpt",
+      "slug": "agents-md-codex",
+      "title": "How to set up AGENTS.md for Codex (with examples)",
+      "description": "Give OpenAI Codex standing instructions with AGENTS.md: where the files go, how Codex combines them, overrides for one folder, size limits, and how to check what it loaded.",
+      "level": "Beginner",
+      "minutes": 9,
+      "format": "Article"
+    },
+    {
+      "track": "chatgpt",
+      "slug": "codex-best-practices",
+      "title": "Codex best practices: the official resources",
+      "description": "OpenAI's own docs, courses, talks and videos on getting good work out of Codex, collected in one place.",
+      "level": "Beginner",
+      "minutes": 5,
+      "format": "Article"
+    },
+    {
+      "track": "claude",
+      "slug": "claude-code-best-practices",
+      "title": "Claude Code best practices: the official resources",
+      "description": "Anthropic's own docs, courses, talks and videos on using Claude Code well, collected in one place.",
+      "level": "Beginner",
+      "minutes": 5,
+      "format": "Article"
+    },
+    {
+      "track": "claude",
+      "slug": "claude-md-guide",
+      "title": "How to write a CLAUDE.md that Claude Code follows (with examples)",
+      "description": "Where CLAUDE.md files go, what to put in them, a full example, and how to check that Claude Code actually loaded and follows your instructions.",
+      "level": "Beginner",
+      "minutes": 10,
+      "format": "Article"
+    },
+    {
+      "track": "claude",
+      "slug": "run-a-team-of-agents",
+      "title": "Be the operator: run a team of Claude Code agents",
+      "description": "How one person runs several Claude Code agents at once: the rules file, the brief, parallel sessions, review steps and guardrails, steering it all from your phone, and how we made this tutorial's video the same way.",
+      "level": "Advanced",
+      "minutes": 15,
+      "format": "Video + article"
+    },
+    {
+      "track": "computer-use",
+      "slug": "playwright-mcp-claude-code",
+      "title": "Let Claude Code drive a browser with Playwright MCP",
+      "description": "Connect Microsoft's Playwright MCP server to Claude Code with one command, then have Claude open pages, fill in forms and test your web app in a real browser.",
+      "level": "Beginner",
+      "minutes": 10,
+      "format": "Article"
+    },
+    {
+      "track": "computer-use",
+      "slug": "what-is-computer-use",
+      "title": "What computer-use agents can do, and how to run them safely",
+      "description": "How AI agents see the screen, click and type, which jobs they're good at today, and the guardrails to put in place first.",
+      "level": "Beginner",
+      "minutes": 8,
+      "format": "Article"
+    }
+  ]
+}
